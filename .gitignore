@@ -1,0 +1,16 @@
+# Environment and IDE
+.venv/
+.idea/
+.ipynb_checkpoints/
+
+# Large data files (over GitHub size limits)
+*.db
+*.sqlite
+sotuv.csv
+clean/sotuvlar.csv
+
+# Power BI file with data (upload the .pbit template instead)
+*.pbix
+
+# Original screenshot (copied to images/dashboard.png)
+Screenshot*.png
